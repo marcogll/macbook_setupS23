@@ -1,41 +1,42 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo.svg" width="110" alt="macbook_setupS23">
+  <a href="https://soul23.mx">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_wh.png">
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png">
+      <img
+        src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png"
+        width="110"
+        alt="Soul:23">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">macbook_setupS23</h1>
 
 <p align="center">
-  Automated macOS setup scripts and shell configurations for development environments.
+  Scripts automatizados de setup para macOS: desarrollo, shell, Docker, ZeroTier y más.
 </p>
 
 <p align="center">
-  <a href="https://img.shields.io/badge/Bash-3a3a3a?style=flat-square&logo=gnubash&logoColor=white">
-    <img src="https://img.shields.io/badge/Bash-3a3a3a?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
-  </a>
-  <a href="https://img.shields.io/badge/Zsh-3a3a3a?style=flat-square&logo=zsh&logoColor=white">
-    <img src="https://img.shields.io/badge/Zsh-3a3a3a?style=flat-square&logo=zsh&logoColor=white" alt="Zsh">
-  </a>
-  <a href="https://img.shields.io/badge/macOS-3a3a3a?style=flat-square&logo=apple&logoColor=white">
-    <img src="https://img.shields.io/badge/macOS-3a3a3a?style=flat-square&logo=apple&logoColor=white" alt="macOS">
-  </a>
-  <a href="https://img.shields.io/badge/Homebrew-3a3a3a?style=flat-square&logo=homebrew&logoColor=white">
-    <img src="https://img.shields.io/badge/Homebrew-3a3a3a?style=flat-square&logo=homebrew&logoColor=white" alt="Homebrew">
-  </a>
-  <a href="https://img.shields.io/badge/Oh%20My%20Posh-3a3a3a?style=flat-square&logo=powershell&logoColor=white">
-    <img src="https://img.shields.io/badge/Oh%20My%20Posh-3a3a3a?style=flat-square&logo=powershell&logoColor=white" alt="Oh My Posh">
-  </a>
-  <a href="https://img.shields.io/badge/Docker-3a3a3a?style=flat-square&logo=docker&logoColor=white">
-    <img src="https://img.shields.io/badge/Docker-3a3a3a?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  </a>
-  <a href="https://img.shields.io/badge/mise-3a3a3a?style=flat-square&logo=materialdesignicons&logoColor=white">
-    <img src="https://img.shields.io/badge/mise-3a3a3a?style=flat-square&logo=materialdesignicons&logoColor=white" alt="mise">
-  </a>
-  <a href="https://img.shields.io/badge/ZeroTier-3a3a3a?style=flat-square&logo=zerotier&logoColor=white">
-    <img src="https://img.shields.io/badge/ZeroTier-3a3a3a?style=flat-square&logo=zerotier&logoColor=white" alt="ZeroTier">
-  </a>
+  <img src="https://img.shields.io/badge/GNU_Bash-3a3a3a?style=flat-square&logo=gnubash&logoColor=white">
+  <img src="https://img.shields.io/badge/Zsh-3a3a3a?style=flat-square&logo=zsh&logoColor=white">
+  <img src="https://img.shields.io/badge/macOS-3a3a3a?style=flat-square&logo=apple&logoColor=white">
+  <img src="https://img.shields.io/badge/Homebrew-3a3a3a?style=flat-square&logo=homebrew&logoColor=white">
+  <img src="https://img.shields.io/badge/Oh_My_Posh-3a3a3a?style=flat-square&logo=powershell&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-3a3a3a?style=flat-square&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/mise-3a3a3a?style=flat-square&logo=materialdesignicons&logoColor=white">
+  <img src="https://img.shields.io/badge/ZeroTier-3a3a3a?style=flat-square&logo=zerotier&logoColor=white">
 </p>
 
 ---
+
+## Description
+
+Scripts automatizados de preparacion de macOS: instalacion de herramientas de desarrollo, configuracion de shell (Zsh + Oh My Posh), Docker, mise, ZeroTier, Node, Python, Java y utilidades del sistema, con un instalador por one-liner via curl.
 
 ## Quick Install
 
