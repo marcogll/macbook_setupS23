@@ -17,6 +17,9 @@
 
 <h1 align="center">macbook_setupS23</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Scripts automatizados de setup para macOS: desarrollo, shell, Docker, ZeroTier y más.
 </p>
